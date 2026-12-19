@@ -41,3 +41,6 @@ docs/video/salida/
 # entregable. La app usa las copias de backend/src/karin_triage/api/estaticos/landing/.
 pauta.pdf
 img/
+
+# PDF de carga en la plataforma: contiene las contraseñas de las cuentas demo.
+entrega-plataforma/
